@@ -1,0 +1,33 @@
+
+
+PREDICTIVE MODELING USING MACHINE LEARNING
+==========================================
+
+Dataset: Students Performance in Exams
+Total Records: 1000
+Target Attribute: math score
+Evaluation Method: 10-Fold Cross Validation
+
+1. LINEAR REGRESSION
+--------------------
+MAE: 4.3161093627698515
+RMSE: 5.415955759872438
+Correlation: 0.9339679999805232
+
+2. DECISION TREE (REPTree)
+--------------------------
+MAE: 5.434970772243126
+RMSE: 6.78574479486326
+Correlation: 0.8946868675429474
+
+3. RANDOM FOREST
+----------------
+MAE: 4.912712034280658
+RMSE: 6.216459370025505
+Correlation: 0.9134545928328884
+
+CONCLUSION
+----------
+All three machine learning models executed successfully.
+Linear Regression achieved the best evaluation results
+among the three models for this dataset.
